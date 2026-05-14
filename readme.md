@@ -40,7 +40,6 @@ This project reinforces:
 Your output should follow these rules:
 
 | Number | Output |
-
 |---|---|
 | 1 | 1 |
 | 3 | Fizz |
@@ -139,7 +138,6 @@ node fizzbuzz.js
 ## Grading Criteria
 
 | Criterion | Weight |
-
 |---|---|
 | Correct FizzBuzz logic | 40% |
 | Proper use of loops and conditionals | 30% |
